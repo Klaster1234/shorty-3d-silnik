@@ -1,0 +1,8 @@
+{
+ "fps": 60, "szer": 1080, "wys": 1920,
+ "ujecia": [["pierwsze", 3.0]],
+ "napisy": {"pierwsze": [[0.1, "Tu zaczyna się"], [1.4, "Twój film."]]},
+ "tytul": null,
+ "dzwieki": [["pierwsze", 0.0, "wiatr", -10], ["pierwsze", 0.9, "uderzenie", -2]],
+ "muzyka": null
+}

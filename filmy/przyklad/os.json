@@ -1,0 +1,16 @@
+{
+ "fps": 60, "szer": 1080, "wys": 1920,
+ "ujecia": [["strzal", 3.3], ["kowadlo", 3.2], ["galop", 3.0]],
+ "napisy": {
+  "strzal": [[0.05, "Puszczasz cięciwę"], [1.25, "i strzała"], [1.85, "już leci."]],
+  "kowadlo": [[0.08, "Od środka"], [0.92, "łuk ma róg,"], [1.62, "który odpycha"], [2.45, "kowadło."]],
+  "galop": [[0.08, "Łuk jest krótki,"], [1.05, "więc strzelisz"], [1.75, "nawet w galopie."]]
+ },
+ "tytul": {"ujecie": "galop", "od": 2.1, "tekst": "Twój tytuł", "podpis": "twoja strona"},
+ "dzwieki": [
+  ["strzal", 0.02, "naciag", -6], ["strzal", 0.98, "cieciwa", 0], ["strzal", 1.03, "swist", -4], ["strzal", 1.2, "wiatr", -14],
+  ["kowadlo", 0.15, "swist", -10], ["kowadlo", 0.92, "stuk", -4], ["kowadlo", 1.62, "uderzenie", 0], ["kowadlo", 1.63, "metal", -7], ["kowadlo", 1.8, "swist", -8],
+  ["galop", 0.0, "tetent", -3], ["galop", 0.0, "wiatr", -14], ["galop", 0.55, "naciag", -8], ["galop", 1.52, "cieciwa", -1], ["galop", 1.58, "swist", -6], ["galop", 2.1, "uderzenie", -4]
+ ],
+ "muzyka": null
+}
